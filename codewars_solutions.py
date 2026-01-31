@@ -1,26 +1,30 @@
-# Solution for Even or Odd
-number = int(input("Enter number"))
-
-if number % 2 == 0:
-    print("Even")
-else:
-    print("Odd") 
+def even_or_odd(number: int) -> str:
+    """
+    Return 'Even' if the integer is even, otherwise return 'Odd'.
+    """
+    return "Even" if number % 2 == 0 else "Odd"
 
 
-# Solution for Convert Number to a String
-newNumber = 100
-stringNumber = str(newNumber)
-print(stringNumber)
-print(type(stringNumber))
+def number_to_string(num) -> str:
+    """
+    Convert a number to its string representation.
+    """
+    return str(num)
 
 
-# Solution for Remove String Spaces
-spaceText = "8 j 8   mBliB8g  imjB8B8  jl  B"
-print(spaceText)
-noSpaceText = spaceText.replace(" ", "")
-print(noSpaceText)
+def no_space(text: str) -> str:
+    """
+    Remove all spaces from the input string and return the result.
+    """
+    return text.replace(" ", "")
 
-# Solution for Vowel Count
-def get_count(spaceText):
-    return sum(1 for char in spaceText if char in 'aeiouAEIOU')
-print(get_count(spaceText))
+
+def get_count(text: str) -> int:
+    """
+    Count the number of vowels (a, e, i, o, u) in the input string.
+    Assumes the kata expects lowercase vowels; supports uppercase as well.
+    """
+    vowels = "aeiouAEIOU"
+    return sum(1 for char in text if char in vowels)
+
+
